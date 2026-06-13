@@ -1,0 +1,19 @@
+{
+  "official_products": [
+    {
+      "product_id": "lianli-uni-fan-sl120-v2-3-black",
+      "brand": "LIAN LI",
+      "model": "UNI FAN SL120 V2",
+      "category": "Fans",
+      "specs": "120mm 三联包 黑色",
+      "source_id": "lianli-official",
+      "source_url": "https://lianli-cn.com/",
+      "attributes": {
+        "size": "120mm",
+        "version": "V2",
+        "pack_quantity": "3",
+        "color": "black"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "candidates": [
+    {
+      "platform": "jd",
+      "sku": "100000000001",
+      "title": "联力 LIAN LI UNI FAN SL120 V2 120mm 三联包 黑色",
+      "product_url": "https://item.jd.com/100000000001.html",
+      "category": "Fans",
+      "brand": "联力",
+      "seller": "示例店铺",
+      "price": 599,
+      "currency": "CNY",
+      "availability": "in_stock",
+      "image_url": "https://example.invalid/product.jpg",
+      "attributes": {
+        "size": "120mm",
+        "version": "V2",
+        "pack_quantity": "3",
+        "color": "black"
+      }
+    }
+  ]
+}

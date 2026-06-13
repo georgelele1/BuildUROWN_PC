@@ -1,0 +1,29 @@
+{
+  "exchange_rates_to_cny": {
+    "USD": 7.25,
+    "EUR": 8.2
+  },
+  "sources": [
+    {
+      "source_id": "vendor-product-example",
+      "url": "https://vendor.example/products/exact-product-page",
+      "category": "GPU",
+      "brand": "Vendor",
+      "model": "Exact retail model",
+      "currency": "CNY",
+      "adapter": "jsonld",
+      "source_role": "official",
+      "enabled": false
+    },
+    {
+      "source_id": "lianli-product-example",
+      "url": "https://lianli-cn.com/productinfo/1512555.html",
+      "category": "Case",
+      "brand": "LIAN LI",
+      "currency": "CNY",
+      "adapter": "lianli",
+      "source_role": "official",
+      "enabled": false
+    }
+  ]
+}

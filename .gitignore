@@ -6,6 +6,9 @@
 
 # Markdown
 *.md
+!README.md
+!specs/
+!specs/**/*.md
 
 # Python
 __pycache__/
@@ -28,6 +31,8 @@ chroma_db/
 
 # Generated reports
 outputs/
+data/products.db
+data/builds.db
 
 # IDE
 .vscode/
